@@ -36,8 +36,4 @@ Networking: Cloudflare Tunnel for secure public access without port forwarding.
 
 
 
-🔒 Code Note
 
-This repository contains the architectural skeleton and frontend assets of PolyLine. The core routing logic (RouteGenerator implementation) has been redacted as it contains proprietary algorithms.
-
-Built by Fahad Alotaibi
